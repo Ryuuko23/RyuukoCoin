@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>$RYUCOIN — Ryuuko the Dragon of PumpFun</title>
+  <meta name="description" content="$RYUCOIN — The chibi dragon token born on Solana and forged in PumpFun. Join the Dragon Keepers." />
+  <meta property="og:title" content="$RYUCOIN — Ryuuko the Dragon of PumpFun" />
+  <meta name="twitter:site" content="@RyuukoCoin" />
+  <meta property="og:image" content="" />
+
+  <!-- Tailwind CDN for quick styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Fullscreen video background */
+    .bg-video-wrap {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      z-index: -2;
+    }
+    .bg-video-wrap video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Dark + orange gradient overlay on top of video so text is readable */
+    .bg-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255,140,0,0.35), transparent 55%),
+        radial-gradient(circle at 80% 80%, rgba(255,60,0,0.35), transparent 55%),
+        linear-gradient(to bottom right, rgba(15,23,42,0.92), rgba(0,0,0,0.9));
+      mix-blend-mode: multiply;
+    }
+
+    .neon {
+      text-shadow: 0 0 12px rgba(255,140,0,0.6);
+    }
+    .glow {
+      filter: drop-shadow(0 6px 18px rgba(255,136,34,0.5));
+    }
+
+    /* Side rockets (optional flair) */
+    .side-rocket {
+      position: fixed;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 3rem;
+      z-index: 20;
+      animation: rocketFloat 2.6s ease-in-out infinite;
+      text-shadow: 0 0 14px rgba(255,255,255,0.8);
+      pointer-events: none;
+    }
+    .side-rocket.left { left: 14px; }
+    .side-rocket.right { right: 14px; animation-delay: 1.3s; }
+
+    @keyframes rocketFloat {
+      0%, 100% { transform: translateY(-50%) translateX(0); opacity: 0.8; }
+      50% { transform: translateY(-55%) translateX(4px); opacity: 1; }
+    }
+
+    @media (max-width: 768px) {
+      .side-rocket {
+        font-size: 2.1rem;
+        top: auto;
+        bottom: 14px;
+      }
+      .side-rocket.left { left: 10px; }
+      .side-rocket.right { right: 10px; }
+    }
+  </style>
+</head>
+<body class="text-slate-100 min-h-screen antialiased">
+
+  <!-- Video background -->
+  <div class="bg-video-wrap">
+    <video src="dragon-bg.mp4" autoplay muted loop playsinline></video>
+  </div>
+
+  <!-- Gradient overlay to keep text readable -->
+  <div class="bg-overlay"></div>
+
+  <!-- Rockets on the sides -->
+  <div class="side-rocket left">🚀</div>
+  <div class="side-rocket right">🚀</div>
+
+  <header class="max-w-6xl mx-auto p-6 flex items-center justify-between relative z-10">
+    <div class="flex items-center gap-4">
+      <div>
+        <h1 class="text-2xl font-extrabold">$RYUCOIN</h1>
+        <p class="text-sm text-orange-300/80">Ryuuko — The Dragon of PumpFun (Solana)</p>
+      </div>
+    </div>
+    <nav class="flex gap-3">
+      <a href="#about" class="px-4 py-2 rounded-md bg-orange-500/20 hover:bg-orange-500/40">About</a>
+      <a href="#roadmap" class="px-4 py-2 rounded-md bg-orange-500/20 hover:bg-orange-500/40">Roadmap</a>
+      <a href="#tokenomics" class="px-4 py-2 rounded-md bg-orange-500/20 hover:bg-orange-500/40">Tokenomics</a>
+      <a href="https://x.com/RyuukoCoin/status/1993313963363516672" target="_blank" class="px-4 py-2 rounded-md bg-gradient-to-r from-orange-400 to-yellow-300 text-slate-900 font-semibold">Join</a>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 pb-20 relative z-10">
+    <!-- Hero -->
+    <section class="grid md:grid-cols-2 gap-8 items-center mt-6">
+      <div class="space-y-6">
+        <h2 class="text-4xl font-extrabold neon">Ryuuko — Feed the Hype, Grow the Flame</h2>
+        <p class="text-slate-100/90 leading-relaxed">
+          Born from a fallen star and forged in the chaos of the web, <strong>$RYUCOIN</strong> is the chibi dragon token on Solana that grows stronger with every mention, meme, and retweet. Join the <em>Dragon Keepers</em> and help ignite the next Dragon Pump.
+        </p>
+
+        <div class="flex gap-3 flex-wrap">
+          <a href="https://x.com/RyuukoCoin/status/1993313963363516672" target="_blank" class="px-5 py-3 rounded-md bg-gradient-to-r from-orange-400 to-red-400 font-semibold text-slate-900">Join the Nest</a>
+          <a href="#tokenomics" class="px-5 py-3 rounded-md border border-orange-300/50 bg-black/30">Tokenomics</a>
+        </div>
+
+        <div class="pt-2 text-sm text-slate-200">Live on: <strong>Solana (PumpFun)</strong> • Ticker: <strong>$RYUCOIN</strong></div>
+      </div>
+
+      <div class="flex items-center justify-center">
+        <div class="w-72 h-72 rounded-2xl bg-black/40 border border-orange-300/40 p-1 glow overflow-hidden">
+          <!-- Optional logo / still image, you can replace src if you want -->
+        <div class="flex items-center justify-center">
+  <div class="w-72 h-72 rounded-2xl bg-black/40 border border-orange-300/40 p-1 glow overflow-hidden">
+    <div class="w-full h-full flex items-center justify-center">
+      <img src="ryuuko.png" alt="$RYUCOIN avatar" class="w-full h-full object-cover rounded-2xl" />
+    </div>
+  </div>
+</div>  
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Story -->
+    <section id="about" class="mt-12 bg-black/60 backdrop-blur-md p-6 rounded-2xl border border-white/5">
+      <h3 class="text-2xl font-bold text-orange-300">The Story</h3>
+      <div class="mt-4 text-slate-100 space-y-3 leading-relaxed text-sm md:text-base">
+        <p><strong>Chapter 1:</strong> Ryuuko was born from a shard of a fallen star in the realm of Solara. Small but radiant, he possessed a strange appetite: he fed on human excitement.</p>
+        <p><strong>Chapter 2:</strong> A digital rift opened and Ryuuko slipped into the blockchain. He landed on Solana, and with the first mentions and memes the charts lit up — the first Dragon Pump was born.</p>
+        <p><strong>Chapter 3:</strong> Drawn to a chaotic playground called PumpFun, Ryuuko bound his spirit to a token: <strong>$RYUCOIN</strong>. From that day, every retweet, every meme, and every new keeper strengthened his flame.</p>
+        <p class="text-orange-200">You are invited to become a Dragon Keeper — spread the hype, create art, share memes, and help Ryuuko soar.</p>
+      </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section id="roadmap" class="max-w-5xl mx-auto mt-12 px-2 md:px-0">
+      <div class="flex items-center gap-4 mb-6">
+        <div>
+          <h2 class="text-2xl font-extrabold text-orange-300">$RYUCOIN Roadmap</h2>
+          <p class="text-sm text-slate-100">
+            Follow Ryuuko's journey from hatchling meme to legendary dragon.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-black/65 backdrop-blur-md rounded-xl p-4 border border-white/5">
+          <h3 class="font-semibold text-lg text-orange-200">Phase 1 — Ember Hatch</h3>
+          <ul class="mt-2 text-sm text-slate-100 list-disc list-inside">
+            <li>Launch $RYUCOIN on Solana</li>
+            <li>Open X &amp; Telegram community</li>
+            <li>First wave of Dragon Keepers</li>
+            <li>Initial lore threads &amp; teaser posts</li>
+          </ul>
+        </div>
+
+        <div class="bg-black/65 backdrop-blur-md rounded-xl p-4 border border-white/5">
+          <h3 class="font-semibold text-lg text-orange-200">Phase 2 — Meme Forest</h3>
+          <ul class="mt-2 text-sm text-slate-100 list-disc list-inside">
+            <li>Meme &amp; art contests</li>
+            <li>PFP / avatar pack for holders</li>
+            <li>Giveaways for active shillers</li>
+            <li>Collabs with other Solana memes</li>
+          </ul>
+        </div>
+
+        <div class="bg-black/65 backdrop-blur-md rounded-xl p-4 border border-white/5">
+          <h3 class="font-semibold text-lg text-orange-200">Phase 3 — Liquidity Lagoon</h3>
+          <ul class="mt-2 text-sm text-slate-100 list-disc list-inside">
+            <li>Strengthen liquidity &amp; incentives</li>
+            <li>Apply to tracking sites when ready</li>
+            <li>Partner AMAs &amp; cross-promo</li>
+            <li>Simple utilities (tip bot / mini-games)</li>
+          </ul>
+        </div>
+
+        <div class="bg-black/65 backdrop-blur-md rounded-xl p-4 border border-white/5">
+          <h3 class="font-semibold text-lg text-orange-200">Phase 4 — Dragon Keep</h3>
+          <ul class="mt-2 text-sm text-slate-100 list-disc list-inside">
+            <li>Limited Ryuuko NFT / badges</li>
+            <li>Community treasury &amp; votes</li>
+            <li>Bigger partnerships &amp; creators</li>
+            <li>More lore, art &amp; maybe a mini anime short</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tokenomics -->
+    <section id="tokenomics" class="mt-10 bg-black/60 backdrop-blur-md p-6 rounded-2xl border border-white/5">
+      <h3 class="text-2xl font-bold text-orange-300">Tokenomics</h3>
+      <div class="mt-4 grid md:grid-cols-2 gap-6 text-sm md:text-base">
+        <div>
+          <table class="w-full text-left">
+            <tbody class="text-slate-100">
+              <tr><td class="py-2 font-semibold">Ticker</td><td class="py-2">$RYUCOIN</td></tr>
+              <tr><td class="py-2 font-semibold">Chain</td><td class="py-2">Solana (PumpFun)</td></tr>
+              <tr><td class="py-2 font-semibold">Total Supply</td><td class="py-2">1,000,000,000</td></tr>
+              <tr><td class="py-2 font-semibold">Creator Wallet</td><td class="py-2">Soon To Be Here</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <p class="text-slate-100">Suggested allocation (example):</p>
+          <ul class="mt-3 text-slate-100 list-disc list-inside">
+            <li>60% Community &amp; Airdrops</li>
+            <li>20% Liquidity</li>
+            <li>10% Team (vested)</li>
+            <li>10% Marketing &amp; Partnerships</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action / Join -->
+    <section id="join" class="mt-12 p-6 rounded-2xl bg-black/65 backdrop-blur-md border border-white/5">
+      <h3 class="text-2xl font-bold text-orange-300">Become a Dragon Keeper</h3>
+      <p class="mt-3 text-slate-100">Follow, share, and create—every bit of hype feeds Ryuuko. Use the links below to join the community and keep the flame burning.</p>
+
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a id="tweetLink" href="#" target="_blank" class="px-4 py-2 rounded-md bg-blue-500 font-semibold">Tweet</a>
+        <a href="https://x.com/RyuukoCoin" target="_blank" class="px-4 py-2 rounded-md bg-slate-700/70">X (Twitter)</a>
+        <a href="https://t.me/RyuCoinCommunity" target="_blank" class="px-4 py-2 rounded-md bg-slate-700/70">Telegram</a>
+        <a href="https://discord.gg/uWftfuwt" target="_blank" class="px-4 py-2 rounded-md bg-slate-700/70">Discord</a>
+      </div>
+
+      <div class="mt-6 text-xs md:text-sm text-slate-300">Note: This site is a community landing page for $RYUCOIN minted on PumpFun (Solana). Always DYOR. This page does not constitute financial advice.</div>
+    </section>
+  </main>
+
+  <footer class="mt-12 text-center text-xs md:text-sm text-slate-200 relative z-10 pb-6">
+    © <span id="year"></span> $RYUCOIN • Ryuuko — The Dragon of PumpFun
+  </footer>
+
+  <script>
+    const tweetText = encodeURIComponent("I just joined the Dragon Keepers — $RYUCOIN is live on PumpFun (Solana)! Feed the hype, watch Ryuuko grow. 🔥🐉 #RYUCOIN #PumpFun");
+    document.getElementById('tweetLink').href = `https://twitter.com/intent/tweet?text=${tweetText}`;
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
